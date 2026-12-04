@@ -1,3 +1,7 @@
 # Ignore all visual studio or VSCode folder if using Visual Studio or VSCode for editing 
 .vs/ 
 .vscode/ 
+
+# Ignore all __pycache__ folders in case running any Python scripts in this repo
+--__pycache__/
+**/__pycache__/
