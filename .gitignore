@@ -3,5 +3,5 @@
 .vscode/ 
 
 # Ignore all __pycache__ folders in case running any Python scripts in this repo
---__pycache__/
+__pycache__/
 **/__pycache__/
